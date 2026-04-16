@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MY profile Card</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <main>
+        <article class="profile-card" data-testid="test-profile-card">
+            
+            <figure class="profile-figure">
+                <img 
+                    src="/images/image.png" 
+                    alt="Portrait of CONQUEST" 
+                    data-testid="test-user-avatar"
+                    class="avatar"
+                >
+            </figure>
+
+            <div class="profile-content">
+                <header>
+                    <h2 data-testid="test-user-name">iamConquest</h2>
+                    <p data-testid="test-user-bio">
+                        Just That Structural Engineer Here to give HNG a try Hopefully I make It past Stage 3 lol.
+                        What else else ohh yea I code as a hobby .
+                    </p>
+                </header>
+
+                <div class="time-container">
+                    <strong>Current Time (ms):</strong>
+                    <span id="current-time" data-testid="test-user-time" aria-live="polite"></span>
+                </div>
+
+                <div class="lists-container">
+                    <section>
+                        <h3>Hobbies</h3>
+                        <ul data-testid="test-user-hobbies">
+                            <li>Gaming
+                            <li>Coding
+                            <li>Engineering</li>
+                        </ul>
+                    </section>
+
+                    <section>
+                        <h3>Dislikes</h3>
+                        <ul data-testid="test-user-dislikes">
+                            <li>Enpty Account Balance
+                            <li>When My FEA fails </li>
+                            <li>Designing Trusses </li>
+                        </ul>
+                    </section>
+                </div>
+
+                <nav aria-label="Social Media Links">
+                    <ul class="social-links" data-testid="test-user-social-links">
+                        <li>
+                            <a href="https://github.com/INDABOT" target="_blank" rel="noopener noreferrer" data-testid="test-user-social-github">GitHub</a>
+                        </li>
+                        <li>
+                            <a href="https://x.com/OkanuChinonso" target="_blank" rel="noopener noreferrer" data-testid="test-user-social-twitter">Twitter</a>
+                        </li>
+                        <li>
+                            <a href="https://www.linkedin.com/in/chinonso-okanu-a62b23376?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" rel="noopener noreferrer" data-testid="test-user-social-linkedin">LinkedIn</a>
+                        </li>
+                    </ul>
+                </nav>
+            </div>
+        </article>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
